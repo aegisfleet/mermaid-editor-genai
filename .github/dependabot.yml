@@ -8,3 +8,7 @@ updates:
     labels:
       - "dependencies"
       - "dependabot"
+    ignore:
+      # eslint-config-next peer range is typescript <6.1.0
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
