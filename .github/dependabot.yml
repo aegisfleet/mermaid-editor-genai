@@ -8,3 +8,9 @@ updates:
     labels:
       - "dependencies"
       - "dependabot"
+    ignore:
+      # TEMPORARY: typescript-eslint (used by eslint-config-next) peers typescript <6.1.0, so TS 7 is held back.
+      # Remove this ignore (and bump typescript to ^7) once typescript-eslint and eslint-config-next support TS 7.
+      # Tracked in the "Re-enable TypeScript 7" issue.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
