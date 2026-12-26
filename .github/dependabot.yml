@@ -8,6 +8,21 @@ updates:
     labels:
       - "dependencies"
       - "dependabot"
+    groups:
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+      next:
+        patterns:
+          - "next"
+          - "eslint-config-next"
+      tailwindcss:
+        patterns:
+          - "tailwindcss"
+          - "@tailwindcss/*"
     ignore:
       # TEMPORARY: typescript-eslint (used by eslint-config-next) peers typescript <6.1.0, so TS 7 is held back.
       # Remove this ignore (and bump typescript to ^7) once typescript-eslint and eslint-config-next support TS 7.
